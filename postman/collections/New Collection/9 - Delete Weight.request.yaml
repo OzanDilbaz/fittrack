@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/weights/6b242fbfe1d4afbe99df0953
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0l2s}}"
+order: 9000
