@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/weights
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"weight\": 80.5,\r
+
+    \  \"date\": \"2026-12-15\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0l2s}}"
+order: 7000

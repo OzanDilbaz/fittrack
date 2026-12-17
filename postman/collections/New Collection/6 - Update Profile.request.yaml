@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/users/me
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"heightCm\": 180,\r
+
+    \  \"goalWeight\": 78,\r
+
+    \  \"unit\": \"kg\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0l2s}}"
+order: 6000
