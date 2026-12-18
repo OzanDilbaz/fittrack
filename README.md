@@ -3,6 +3,7 @@
 Full-stack web application built for **Web Programming 2026 (Biruni University)**.
 
 ## Team
+**GitHub Repository:** https://github.com/OzanDilbaz/fittrack
 - **Yiğit Özdemir (230408020)** — Frontend Core & Workout Module
 - **Ozan Dilbaz (230408022)** — Backend Core & User Module
 - **Muhammed Ali Uğur (240408015)** — UI/UX & Analytics Module
@@ -25,6 +26,7 @@ Or update `MONGO_URI` inside `server/.env` with your MongoDB Atlas connection st
 ### 2. Run Backend
 ```powershell
 cd server
+cp .env.example .env
 npm install
 npm run dev
 ```
@@ -33,6 +35,7 @@ Health check: `http://localhost:5000/api/health`
 ### 3. Run Frontend
 ```powershell
 cd client
+cp .env.example .env
 npm install
 npm run dev
 ```
