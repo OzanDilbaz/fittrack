@@ -7,7 +7,7 @@ import userRoutes from './routes/users.js';
 import exerciseRoutes from './routes/exercises.js';
 import workoutRoutes from './routes/workouts.js';
 import weightRoutes from './routes/weights.js';
-//import statsRoutes from './routes/stats.js';
+import statsRoutes from './routes/stats.js';
 
 const app = express();
 
@@ -27,7 +27,7 @@ app.use('/api/users', userRoutes);
 app.use('/api/exercises', exerciseRoutes);
 app.use('/api/workouts', workoutRoutes);
 app.use('/api/weights', weightRoutes);
-//app.use('/api/stats', statsRoutes);
+app.use('/api/stats', statsRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Endpoint not found' });
