@@ -4,8 +4,8 @@ import cors from 'cors';
 import { connectDB } from './config/db.js';
 import authRoutes from './routes/auth.js';
 import userRoutes from './routes/users.js';
-//import exerciseRoutes from './routes/exercises.js';
-//import workoutRoutes from './routes/workouts.js';
+import exerciseRoutes from './routes/exercises.js';
+import workoutRoutes from './routes/workouts.js';
 import weightRoutes from './routes/weights.js';
 //import statsRoutes from './routes/stats.js';
 
@@ -24,8 +24,8 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
-//app.use('/api/exercises', exerciseRoutes);
-//app.use('/api/workouts', workoutRoutes);
+app.use('/api/exercises', exerciseRoutes);
+app.use('/api/workouts', workoutRoutes);
 app.use('/api/weights', weightRoutes);
 //app.use('/api/stats', statsRoutes);
 
